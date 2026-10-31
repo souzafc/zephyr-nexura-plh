@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
+import Script from "next/script";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import "./globals.css";
@@ -42,6 +43,11 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <Header />
         {children}
         <Footer />
+        <Script
+          src="https://jljxqdhhruibdczmfygo.supabase.co/functions/v1/widget?loader=1"
+          strategy="afterInteractive"
+          data-install-id="inst_baca4a7a81ad4dcc925efcf027623f87"
+        />
       </body>
     </html>
   );
