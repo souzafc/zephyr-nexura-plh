@@ -44,6 +44,16 @@ export function ContactForm() {
         </select>
       </label>
       <label className="grid gap-1 text-sm">
+        Service division
+        <select required name="division" className="rounded-lg border border-black/15 px-3 py-2">
+          <option value="">Choose a division</option>
+          <option>Plumbing</option>
+          <option>HVAC</option>
+          <option>Landscaping</option>
+          <option>Multiple divisions</option>
+        </select>
+      </label>
+      <label className="grid gap-1 text-sm">
         How can we help?
         <textarea required name="message" rows={5} className="rounded-lg border border-black/15 px-3 py-2" />
       </label>

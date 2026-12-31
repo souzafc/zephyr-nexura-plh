@@ -89,8 +89,8 @@ export default function Home() {
       <section className="mx-auto max-w-6xl px-4 py-16">
         <h2 className="text-2xl font-semibold text-navy">Brands across all three divisions</h2>
         <p className="mt-2 max-w-2xl text-muted">
-          We specify, install, and service all models — from premium irrigation controllers to
-          value-line mowers and Florida-friendly plant palettes.
+          Fixtures and piping, heating and cooling equipment, turf and irrigation systems —
+          explore the manufacturers represented across our three divisions.
         </p>
         <div className="mt-6 flex flex-wrap gap-2">
           {brands.map((brand) => (

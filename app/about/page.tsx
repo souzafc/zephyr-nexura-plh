@@ -20,8 +20,8 @@ export default function AboutPage() {
       <section className="mt-10 rounded-2xl bg-white p-8">
         <h2 className="text-2xl font-semibold text-navy">Principal licenses and memberships</h2>
         <p className="mt-2 text-muted">
-          We maintain credentials with the main Florida and national bodies that govern landscape
-          contracting, irrigation, and plant-care quality.
+          This demonstration combines illustrative credentials for plumbing, HVAC,
+          landscaping, irrigation, and plant-care quality. No real credentials are claimed.
         </p>
         <ul className="mt-8 grid gap-5 md:grid-cols-2">
           {licenses.map((lic) => (
