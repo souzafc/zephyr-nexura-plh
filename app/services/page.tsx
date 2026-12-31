@@ -5,7 +5,7 @@ import { brands, company, services } from "@/lib/content";
 export const metadata: Metadata = {
   title: "Services",
   description:
-    "Residential, commercial, and industrial landscaping, irrigation, and grounds care in Pasco, Hillsborough, Pinellas, and Hernando counties.",
+    "Plumbing, HVAC, and landscaping services in Pasco, Hillsborough, Pinellas, and Hernando counties.",
 };
 
 export default function ServicesPage() {
@@ -13,9 +13,8 @@ export default function ServicesPage() {
     <main className="mx-auto max-w-6xl px-4 py-16">
       <h1 className="text-4xl font-semibold tracking-tight text-navy">Services</h1>
       <p className="mt-4 max-w-2xl text-muted">
-        {company.name} designs, installs, and maintains every common landscape system —
-        turf, beds, trees, irrigation, and drainage — for homes, businesses, and industrial
-        facilities.
+        {company.name} brings three specialist divisions together: Plumbing, HVAC, and Landscaping.
+        Residential, commercial, and industrial services across our four-county area.
       </p>
 
       <div className="mt-12 grid gap-8">

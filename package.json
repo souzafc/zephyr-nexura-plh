@@ -1,6 +1,6 @@
 {
-  "name": "space33-zephyr-nexura-landscaping",
-  "version": "0.2.0",
+  "name": "zephyr-nexura-plh",
+  "version": "1.0.0",
   "private": true,
   "scripts": {
     "dev": "next dev",

@@ -4,7 +4,7 @@ import { company, licenses } from "@/lib/content";
 export const metadata: Metadata = {
   title: "Licensing & About",
   description:
-    "About Zephyr Nexura Landscaping and the principal licenses, certifications, and memberships we hold in Florida.",
+    "About Zephyr Nexura PLH and the principal licenses, certifications, and memberships we hold in Florida.",
 };
 
 export default function AboutPage() {

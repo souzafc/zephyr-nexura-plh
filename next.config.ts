@@ -3,10 +3,7 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   outputFileTracingIncludes: {
     "/materials/[file]": [
-      "./docs/Zephyr-Nexura-Landscaping-Capabilities-Portfolio.pdf",
-      "./docs/Zephyr-Nexura-Landscaping-Capabilities-Portfolio-Free.pdf",
-      "./docs/Zephyr-Nexura-Landscaping-Capabilities-Portfolio-Free.txt",
-      "./docs/Zephyr-Nexura-Landscaping-Capabilities-Portfolio-Free.docx",
+      "./docs/Zephyr-Nexura-PLH-Capabilities.txt",
     ],
   },
   images: {

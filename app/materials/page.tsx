@@ -4,7 +4,7 @@ import { materials } from "@/lib/content";
 export const metadata: Metadata = {
   title: "Materials",
   description:
-    "Download the Zephyr Nexura Landscaping capabilities portfolio: the full edition and a shorter extract under 0.5 MB.",
+    "Download the Zephyr Nexura PLH capabilities portfolio: the full edition and a shorter extract under 0.5 MB.",
 };
 
 export default function MaterialsPage() {

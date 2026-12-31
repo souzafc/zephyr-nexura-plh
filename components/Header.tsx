@@ -14,7 +14,7 @@ export function Header() {
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3">
         <Link href="/" className="flex items-baseline gap-2" onClick={() => setOpen(false)}>
           <span className="text-lg font-semibold tracking-tight">Zephyr Nexura</span>
-          <span className="text-ice text-sm font-medium">Landscaping</span>
+          <span className="text-ice text-sm font-medium">PLH</span>
         </Link>
 
         <nav className="hidden items-center gap-1 xl:flex">

@@ -29,11 +29,11 @@ export default function Home() {
             Pasco County · Serving Tampa Bay North
           </p>
           <h1 className="mt-4 max-w-3xl text-4xl font-semibold tracking-tight md:text-5xl">
-            Lawns, planting, and irrigation for homes, businesses, and industrial sites.
+            Your pipes. Your climate. Your landscape.
           </h1>
           <p className="mt-5 max-w-2xl text-lg text-white/80">{company.tagline}</p>
           <p className="mt-3 max-w-2xl text-white/70">
-            Sales and service on every major turf, plant, and irrigation brand. Residential, commercial,
+            Plumbing, HVAC, and landscaping for residential, commercial,
             and industrial work across Pasco, Hillsborough, Pinellas, and Hernando counties.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
@@ -87,7 +87,7 @@ export default function Home() {
       </section>
 
       <section className="mx-auto max-w-6xl px-4 py-16">
-        <h2 className="text-2xl font-semibold text-navy">Every major landscape brand</h2>
+        <h2 className="text-2xl font-semibold text-navy">Brands across all three divisions</h2>
         <p className="mt-2 max-w-2xl text-muted">
           We specify, install, and service all models — from premium irrigation controllers to
           value-line mowers and Florida-friendly plant palettes.
@@ -108,10 +108,10 @@ export default function Home() {
         <div className="mx-auto max-w-6xl px-4">
           <h2 className="text-2xl font-semibold">Licensed with the agencies that matter</h2>
           <p className="mt-2 max-w-2xl text-white/70">
-            Permits, pesticide credentials, and crew certifications are in place before we roll a truck.
+            Illustrative plumbing, HVAC, and landscaping credentials for this fictitious demonstration.
           </p>
           <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-            {licenses.slice(0, 4).map((lic) => (
+            {licenses.map((lic) => (
               <li key={lic.name} className="rounded-xl border border-white/15 bg-white/5 p-4">
                 <p className="font-medium">{lic.name}</p>
                 <p className="mt-2 text-sm text-white/65">{lic.id}</p>
@@ -135,7 +135,7 @@ export default function Home() {
           </Link>
         </div>
         <div className="mt-8 grid gap-6 md:grid-cols-3">
-          {portfolio.slice(0, 3).map((job) => (
+          {[portfolio[0], portfolio[2], portfolio[4]].map((job) => (
             <article key={job.title} className="overflow-hidden rounded-2xl bg-white shadow-sm">
               <div className="relative h-44">
                 <Image src={job.image} alt="" fill className="object-cover" />
@@ -186,7 +186,7 @@ export default function Home() {
         <div className="mx-auto max-w-6xl px-4">
           <h2 className="text-2xl font-semibold text-navy">Satisfied customers</h2>
           <div className="mt-8 grid gap-6 md:grid-cols-3">
-            {reviews.slice(0, 3).map((review) => (
+            {[reviews[0], reviews[2], reviews[4]].map((review) => (
               <blockquote key={review.name} className="rounded-2xl border border-black/8 p-6">
                 <p className="text-sm text-foreground">“{review.quote}”</p>
                 <footer className="mt-4 text-sm font-semibold text-navy">

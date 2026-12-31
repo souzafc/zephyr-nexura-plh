@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
-import Script from "next/script";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import "./globals.css";
@@ -17,11 +16,11 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: {
-    default: "Zephyr Nexura Landscaping",
-    template: "%s | Zephyr Nexura Landscaping",
+    default: "Zephyr Nexura PLH",
+    template: "%s | Zephyr Nexura PLH",
   },
   description:
-    "Fictitious landscaping company based in Port Nexura, Florida. Lawn care, irrigation, and planting. Residential, commercial, and industrial service across Pasco, Hillsborough, Pinellas, and Hernando counties.",
+    "Fictitious multi-service company based in Port Nexura, Florida. Plumbing, HVAC, and Landscaping. Residential, commercial, and industrial service across Pasco, Hillsborough, Pinellas, and Hernando counties.",
   robots: {
     index: false,
     follow: false,
@@ -43,11 +42,6 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <Header />
         {children}
         <Footer />
-        <Script
-          src="https://jljxqdhhruibdczmfygo.supabase.co/functions/v1/widget?loader=1"
-          strategy="afterInteractive"
-          data-install-id="inst_baca4a7a81ad4dcc925efcf027623f87"
-        />
       </body>
     </html>
   );

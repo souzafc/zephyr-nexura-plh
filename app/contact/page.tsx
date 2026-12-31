@@ -4,7 +4,7 @@ import { company } from "@/lib/content";
 
 export const metadata: Metadata = {
   title: "Contact",
-  description: "Request landscaping service from Zephyr Nexura Landscaping in Port Nexura, Florida (fictitious).",
+  description: "Request plumbing, HVAC, or landscaping service from Zephyr Nexura PLH in Port Nexura, Florida (fictitious).",
 };
 
 export default function ContactPage() {
